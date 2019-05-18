@@ -48,7 +48,7 @@ Then on the Channels section (this is the ones on line 4 and 5 if using Notepad+
 the channel ID needs to be added as follows.
  ``` 
   "chatChannels": [
-    "559063516510683151"
+    "562325962231119883"
   ],
   "logChannels": [
     "562325962231119883"
