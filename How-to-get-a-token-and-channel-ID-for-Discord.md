@@ -48,9 +48,10 @@ Then on the Channels section (this is the ones on line 4 and 5 if using Notepad+
 the channel ID needs to be added as follows.
  ``` 
   "chatChannels": [
-    "562325962231119883"
+    "<a channel id>"
   ],
   "logChannels": [
-    "562325962231119883"
+    "<another channel id>"
   ], 
 ```
+Note : A logChannel is not required for the mod to work
