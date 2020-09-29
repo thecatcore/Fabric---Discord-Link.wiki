@@ -1,0 +1,55 @@
+
+
+----
+'''Note: 🏗 This wiki is a work in progress and unfinished.'''
+
+'''If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, open an [https://github.com/arthurbambou/Fabric---Discord-Link/issues/new/choose issue].'''
+----
+
+
+{| align="right"
+  | __TOC__
+|}
+
+
+This page documents every option in the <code>fdlink.json</code> file. Use the table of contents to read about the config option you want to know more about.<br/>
+You will find explanations and examples for every entry (with default values in case they exist).
+
+
+==== <code>token</code> ====
+The token of your discord bot.
+
+'''⚠️ Always put the token in quotation marks! ⚠️'''
+
+<h5>Example</h5>
+<source lang="yaml" line start="3">
+ "token": "NaI4MTc4Mzg1OCNwNDWwMjY1.Xv3nIQ.wOvQ26QBtzqrAiyU7r9LOXWw7tA"
+</source>
+
+
+==== <code>chatChannels</code> ====
+A list of all id(s) of the channels you want Fabric-Discord Link to operate in.<br/>
+To get a channel id, right click on the channel in Discord and select ''Copy ID''. (IMAGE to be added)
+<!-- Image to be added here -->
+
+<h5>Example</h5>
+<source lang="yaml" line start="3">
+ "chatChannels": [
+    "760237086518347895",
+    "760227789517533780"
+  ]
+</source>
+
+==== <code>logChannels</code> ====
+
+==== <code>ignoreBots</code> ====
+
+== '''<code>minecraftToDiscord</code>''' ==
+
+==== <code>enableDebugLogs</code> ====
+==== <code>messages</code> ====
+==== <code>chatChannels / logChannels</code> ====
+
+
+
+
