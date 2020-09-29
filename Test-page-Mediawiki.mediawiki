@@ -17,23 +17,25 @@ The token of your discord bot.
 '''⚠️ Always put the token in quotation marks! ⚠️'''
 
 <h5>Example</h5>
-<source lang="yaml" line start="3">
+```yaml
  "token": "NaI4MTc4Mzg1OCNwNDWwMjY1.Xv3nIQ.wOvQ26QBtzqrAiyU7r9LOXWw7tA"
-</source>
+```
 
 
 ==== <code>chatChannels</code> ====
 A list of all id(s) of the channels you want Fabric-Discord Link to operate in.<br/>
-To get a channel id, right click on the channel in Discord and select ''Copy ID''. (IMAGE to be added)
-<!-- Image to be added here -->
+To get a channel id, right click on the channel in Discord and select ''Copy ID''.
+
+<img src="https://raw.githubusercontent.com/wiki/arthurbambou/Fabric---Discord-Link/images/copy_channel_id.jpg" width="200" img>  
 
 <h5>Example</h5>
-<source lang="yaml" line start="3">
- "chatChannels": [
-    "760237086518347895",
-    "760227789517533780"
-  ]
-</source>
+```yaml
+"chatChannels": [
+  "760237086518347895",
+  "739809848951790078"
+]
+```
+
 
 ==== <code>logChannels</code> ====
 
