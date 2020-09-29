@@ -7,11 +7,6 @@
 ----
 
 
-{| align="right"
-  | __TOC__
-|}
-
-
 This page documents every option in the <code>fdlink.json</code> file. Use the table of contents to read about the config option you want to know more about.<br/>
 You will find explanations and examples for every entry (with default values in case they exist).
 
