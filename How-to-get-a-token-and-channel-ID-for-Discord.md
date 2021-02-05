@@ -17,7 +17,7 @@ From here you can Reveal and Copy the Token which is needed for the config file 
 ## Add your new Discord bot user to your Discord server/guild
 Under the General Information tab, you can see a "Client ID".
 Replace CLIENT_ID in the following URL and go to the page.
-https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID&scope=bot&permissions=3072
+https://discord.com/oauth2/authorize?client_id=CLIENT_ID&scope=bot&permissions=3072
 
 ![](https://camo.githubusercontent.com/4b0a50d5ebc7e26f28a8a7d87563c86afafb7e7c/68747470733a2f2f6368696b616368692e6e65742f4368696b61636869446973636f72642f77696b692f646973636f72642d746f6b656e2d352e706e67)
 
