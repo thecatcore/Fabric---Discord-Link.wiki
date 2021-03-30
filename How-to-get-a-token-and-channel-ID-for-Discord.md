@@ -27,7 +27,7 @@ On Discord, open your User Settings -> Appearance -> Enable Developer Mode.
 
 Rightclick on the Discord text channel you want the bot to interact with and press "Copy ID".
 
-![](https://camo.githubusercontent.com/caf9c8705f514596cb241816e26e8cab0c349dd9/68747470733a2f2f6368696b616368692e6e65742f4368696b61636869446973636f72642f77696b692f646973636f72642d746f6b656e2d372e706e67)
+![](https://user-images.githubusercontent.com/24855774/112932356-beef4c00-90eb-11eb-85da-4ddb5b7b84cb.png)
 
 # Insert the token into the config file on the Minecraft server
 If you don't have the config file, start the server with the mod installed, and it will generate a default config file.
