@@ -4,3 +4,6 @@
 ***
 
 Welcome to the Fabric<->Discord-Link wiki!
+
+
+If it doesn't work and makes your server crash: Make sure your bot has the correct permissions to read/write in the discord channels.
